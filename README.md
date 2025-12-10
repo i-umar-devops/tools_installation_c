@@ -15,6 +15,3 @@ The scripts help install and (optionally) configure:
 
 > Each tool has its own shell script with the commands required to install it and basic verification steps.
 
-## How to use
-
-1. Clone the repository:
